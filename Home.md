@@ -1,4 +1,4 @@
-this extension puts a content script into every page it can (doesn't work on sandboxed pages or in a few select textboxes). 
+# # # this extension puts a content script into every page it can (doesn't work on sandboxed pages or in a few select textboxes). 
 these content scripts send the keys you press while holding ctrl to the background script 
 which then does the correct action. Specifically, if you type for example, Ctrl+1+2 it will 
 bring you to the 12th tab from the left and if you type Ctrl+-+2 it will bring you to the 2nd tab 
